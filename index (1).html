@@ -31,7 +31,7 @@ strong{color:#922b21}
 .subitem{margin-left:1.6em;list-style:circle}
 .note{background:#e8f4fd;border:1px dashed #5b8db8;border-radius:8px;padding:0 .4em;font-size:.92em}
 .flow{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.flow div{flex:1;min-width:140px;border-radius:12px;padding:10px;text-align:center;font-weight:700}.flow small{display:block;font-weight:400}
-</style></head><body>
+</style></head><body><div style="position:sticky;top:0;background:#fff;padding:10px;z-index:99"><input id="kw" placeholder="關鍵字搜尋，如：失眠" style="width:70%;padding:10px;font-size:18px"><button onclick="doSearch()" style="padding:10px 18px;font-size:18px">搜尋</button><div id="results"></div></div><script>function doSearch(){let k=document.getElementById('kw').value.trim();let r=document.getElementById('results');r.innerHTML='';if(!k)return;document.querySelectorAll('li,p,td,h2,h3').forEach(e=>{if(e.innerText&&e.innerText.includes(k)){let a=document.createElement('a');a.href='#';a.innerText=e.innerText.slice(0,80);a.style.display='block';a.onclick=ev=>{ev.preventDefault();e.scrollIntoView({behavior:'smooth'});e.style.background='#fff3a0'};r.appendChild(a)}});if(!r.innerHTML)r.innerText='找不到「'+k+'」'}</script>
 <header><h1>手少陰心經</h1><p>講義與手寫筆記整理・依穴位順序</p><p>極泉 → 青靈 → 少海 → 靈道 → 通里 → 陰郄 → 神門 → 少府 → 少衝</p></header>
 <nav><a href="#c0">總論</a><a href="#c1">極泉</a><a href="#c2">青靈</a><a href="#c3">少海</a><a href="#c4">靈道</a><a href="#c5">通里</a><a href="#c6">陰郄</a><a href="#c7">神門</a><a href="#c8">少府</a><a href="#c9">少衝</a></nav><main><p>來源：《古法針灸學｜古法針灸淺注》（v0.008 版）照片 20 張（2026-12-26 傳入）。</p>
 <p>整理原則：依心經穴位順序；印刷文字照錄，手寫筆記以<span class="hand">手寫</span>標示並整合至相關穴位／議題；看不清處標<span class="todo">待確認</span>，不自行補充講義外內容。</p>
